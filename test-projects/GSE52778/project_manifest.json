@@ -1,0 +1,104 @@
+{
+  "steps": [
+    {
+      "skill": "bulk-geo-data-prep",
+      "accession": "GSE52778",
+      "organism": "human",
+      "data_source": "ncbi_generated",
+      "gene_id_mapping": {
+        "from_type": "ENTREZID",
+        "to": "ENSEMBL",
+        "n_input_genes": 39376,
+        "n_final_genes": 31800,
+        "n_dropped_no_ensembl": 10935
+      },
+      "clinical_metadata_source": "characteristics_ch1",
+      "group_column_used": "treatment",
+      "batch_column_used": null,
+      "packages": {
+        "GEOquery": "2.76.0",
+        "AnnotationDbi": "1.70.0",
+        "org.Hs.eg.db": "3.21.0"
+      },
+      "timestamp": "2026-07-13T13:01:11+0800"
+    },
+    {
+      "skill": "bulk-deg-analysis",
+      "comparison": "Dexamethasone_vs_Untreated",
+      "method": "deseq2",
+      "data_type": "raw_counts",
+      "n_genes_before_filter": 31800,
+      "n_genes_after_filter": 17437,
+      "timestamp": "2026-07-13T15:13:43+0800"
+    },
+    {
+      "skill": "bulk-deg-analysis",
+      "comparison": "Albuterol_Dexamethasone_vs_Untreated",
+      "method": "deseq2",
+      "data_type": "raw_counts",
+      "n_genes_before_filter": 31800,
+      "n_genes_after_filter": 17437,
+      "timestamp": "2026-07-13T15:13:52+0800"
+    },
+    {
+      "skill": "bulk-deg-analysis",
+      "comparison": "Dexamethasone_vs_Untreated",
+      "method": "deseq2",
+      "data_type": "raw_counts",
+      "n_genes_before_filter": 31800,
+      "n_genes_after_filter": 17437,
+      "timestamp": "2026-07-13T15:44:50+0800"
+    },
+    {
+      "skill": "bulk-deg-analysis",
+      "comparison": "Albuterol_Dexamethasone_vs_Untreated",
+      "method": "deseq2",
+      "data_type": "raw_counts",
+      "n_genes_before_filter": 31800,
+      "n_genes_after_filter": 17437,
+      "timestamp": "2026-07-13T15:44:59+0800"
+    },
+    {
+      "skill": "bulk-enrichment-analysis",
+      "comparison": "Dexamethasone_vs_Untreated",
+      "modes_run": [
+        "ora_go",
+        "gsea_go",
+        "ora_kegg",
+        "gsea_kegg"
+      ],
+      "timestamp": "2026-07-13T16:03:16+0800"
+    },
+    {
+      "skill": "bulk-enrichment-analysis",
+      "comparison": "Dexamethasone_vs_Untreated",
+      "modes_run": [
+        "ora_go",
+        "gsea_go",
+        "ora_kegg",
+        "gsea_kegg"
+      ],
+      "timestamp": "2026-07-13T16:14:15+0800"
+    },
+    {
+      "skill": "bulk-ppi-network",
+      "comparison": "Dexamethasone_vs_Untreated",
+      "organism": "human",
+      "score_threshold": 400,
+      "n_significant_genes": 6,
+      "n_mapped": 5,
+      "n_unmapped": 1,
+      "timestamp": "2026-07-14T09:36:23+0800"
+    },
+    {
+      "skill": "bulk-ppi-network",
+      "comparison": "Dexamethasone_vs_Untreated",
+      "organism": "human",
+      "score_threshold": 400,
+      "n_significant_genes": 165,
+      "n_mapped": 147,
+      "n_unmapped": 14,
+      "timestamp": "2026-07-14T09:39:56+0800"
+    }
+  ]
+}

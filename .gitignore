@@ -1,0 +1,14 @@
+# Raw downloaded data (GEO series matrices, supplementary tarballs, STRING reference data) --
+# large, regenerable directly from NCBI/STRING, not source. Generated contract outputs
+# (01_expression_matrix/, 02_batch_corrected/, 03_deg_results/, 05_enrichment/,
+# 06_ppi_network/, project_manifest.json) are kept as real-data validation evidence.
+test-projects/*/00_raw/
+
+# R session artifacts
+.Rhistory
+.RData
+.Rproj.user/
+
+# OS junk
+Thumbs.db
+.DS_Store

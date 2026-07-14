@@ -1,0 +1,17 @@
+sample_id	group	batch	tissue	ercc_mix	cell_line	cell_type
+GSM1275862	Untreated	NA	human airway smooth muscle cells	-	N61311	airway smooth muscle cells
+GSM1275863	Dexamethasone	NA	human airway smooth muscle cells	-	N61311	airway smooth muscle cells
+GSM1275864	Albuterol	NA	human airway smooth muscle cells	-	N61311	airway smooth muscle cells
+GSM1275865	Albuterol_Dexamethasone	NA	human airway smooth muscle cells	-	N61311	airway smooth muscle cells
+GSM1275866	Untreated	NA	human airway smooth muscle cells	-	N052611	airway smooth muscle cells
+GSM1275867	Dexamethasone	NA	human airway smooth muscle cells	1	N052611	airway smooth muscle cells
+GSM1275868	Albuterol	NA	human airway smooth muscle cells	1	N052611	airway smooth muscle cells
+GSM1275869	Albuterol_Dexamethasone	NA	human airway smooth muscle cells	1	N052611	airway smooth muscle cells
+GSM1275870	Untreated	NA	human airway smooth muscle cells	-	N080611	airway smooth muscle cells
+GSM1275871	Dexamethasone	NA	human airway smooth muscle cells	-	N080611	airway smooth muscle cells
+GSM1275872	Albuterol	NA	human airway smooth muscle cells	-	N080611	airway smooth muscle cells
+GSM1275873	Albuterol_Dexamethasone	NA	human airway smooth muscle cells	-	N080611	airway smooth muscle cells
+GSM1275874	Untreated	NA	human airway smooth muscle cells	1	N061011	airway smooth muscle cells
+GSM1275875	Dexamethasone	NA	human airway smooth muscle cells	1	N061011	airway smooth muscle cells
+GSM1275876	Albuterol	NA	human airway smooth muscle cells	1	N061011	airway smooth muscle cells
+GSM1275877	Albuterol_Dexamethasone	NA	human airway smooth muscle cells	1	N061011	airway smooth muscle cells

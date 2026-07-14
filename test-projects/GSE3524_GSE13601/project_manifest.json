@@ -1,0 +1,13 @@
+{
+  "steps": [
+    {
+      "skill": "bulk-combat-correction",
+      "method": "combat",
+      "data_type": "processed",
+      "confounding": "not_confounded",
+      "compatibility_warnings": "batches use different platforms (GSE13601=GPL8300; GSE3524=GPL96) -- ComBat wasn't designed for cross-platform correction; tell the user explicitly before proceeding, don't treat this as routine",
+      "n_genes": 8244,
+      "timestamp": "2026-07-14T11:13:16+0800"
+    }
+  ]
+}
