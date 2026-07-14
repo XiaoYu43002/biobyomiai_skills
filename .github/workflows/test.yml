@@ -1,0 +1,42 @@
+name: R tests
+
+# Runs every skill's regression test suite (run_all_tests.R) on every push/PR to main.
+# Uses the official Bioconductor Docker image rather than a bare Ubuntu runner --
+# most system-level build dependencies for packages like DESeq2/STRINGdb/clusterProfiler
+# are already present there, which meaningfully reduces build failures compared to
+# compiling everything from scratch on a generic runner.
+#
+# First run (cold cache) is expected to take a while -- this project's dependency set
+# includes several packages that compile from source (see install_dependencies.R's note
+# about gsubfn needing a source build). Caching the R library directory keeps subsequent
+# runs much faster.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch: {}
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    container:
+      image: bioconductor/bioconductor_docker:RELEASE_3_21
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Cache R library
+        uses: actions/cache@v4
+        with:
+          path: /usr/local/lib/R/site-library
+          key: ${{ runner.os }}-bioc-3.21-${{ hashFiles('install_dependencies.R') }}
+          restore-keys: |
+            ${{ runner.os }}-bioc-3.21-
+
+      - name: Install dependencies
+        run: Rscript install_dependencies.R
+
+      - name: Run all skill test suites
+        run: Rscript run_all_tests.R
